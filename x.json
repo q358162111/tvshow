@@ -1,6 +1,6 @@
 {
   "wallpaper": "https://imgapi.cn/bing.php?rand=true",
-  "spider": "./spider.jar;md5;ce540629ab73a100eb0a75592911aa79",
+  "spider": "./spider.jar;md5;0a39dbdffcdab62f2ca60dee3926e1c9",
   "lives": [
     {
       "name": "live",
@@ -162,15 +162,6 @@
       "name": "🅰️零度动漫",
       "type": 3,
       "api": "csp_ZeroDm",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "LIBVIO",
-      "name": "🔻LIBVIO",
-      "type": 3,
-      "api": "csp_LibVio",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
