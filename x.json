@@ -1,6 +1,6 @@
 {
   "wallpaper": "https://imgapi.cn/bing.php?rand=true",
-  "spider": "./spider.jar;md5;1db1cb49caf0dfaed2632448f3078e68",
+  "spider": "./spider.jar;md5;8cce2104405297cbf26ec4b3a7e13674",
   "lives": [
     {
       "name": "live",
